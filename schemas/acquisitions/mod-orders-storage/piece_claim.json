@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "description": "Claim state of a piece, set by mod-orders when it claims the piece",
+  "PieceClaim": {
+    "type": "object",
+    "properties": {
+      "sequence": {
+        "description": "Claim sequence the piece is progressing in. Absent = the piece is not claimed by a sequence",
+        "type": "object",
+        "$ref": "piece_claim_sequence.json#/PieceClaimSequence"
+      }
+    },
+    "additionalProperties": false
+  }
+}
