@@ -151,6 +151,11 @@
         "description": "External note for Send Claim action to share with Vendor",
         "type": "string"
       },
+      "claim": {
+        "description": "Claim state of the piece, set by mod-orders when it claims the piece",
+        "type": "object",
+        "$ref": "piece_claim.json#/PieceClaim"
+      },
       "metadata": {
         "type": "object",
         "$ref": "../../common/metadata.json",

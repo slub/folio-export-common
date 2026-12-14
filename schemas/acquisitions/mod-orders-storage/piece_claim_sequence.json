@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "description": "Position of a piece in a claim sequence",
+  "PieceClaimSequence": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "description": "UUID of the claim sequence",
+        "type": "string",
+        "format": "uuid"
+      },
+      "stage": {
+        "description": "Stage of the claim sequence that was sent last",
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "additionalProperties": false,
+    "required": [
+      "id"
+    ]
+  }
+}
